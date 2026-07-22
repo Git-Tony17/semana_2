@@ -1,0 +1,15 @@
+LABORATORIO No. 2 - FORMATOS DE ARCHIVOS
+
+RESPUESTAS
+
+1. ¿Qué función cumple File.ReadAllLines()?
+File.ReadAllLines() lee todas las líneas de un archivo de texto y las guarda en un arreglo de tipo string. Cada posición del arreglo contiene una línea del archivo.
+
+2. ¿Para qué sirve Split(',')?
+Split(',') divide una cadena de texto cada vez que encuentra una coma. En este laboratorio permite separar el Id, el Nombre y la Carrera de cada estudiante.
+
+3. ¿Qué ventaja tiene utilizar una List<Estudiante>?
+Una List<Estudiante> permite guardar varios objetos de tipo Estudiante en una sola colección. También facilita agregar, recorrer, buscar, modificar o eliminar estudiantes.
+
+4. ¿Qué es JSON y para qué se utiliza?
+JSON significa JavaScript Object Notation. Es un formato de texto utilizado para almacenar e intercambiar datos de manera ordenada. Se usa para guardar información y comunicar datos entre programas, aplicaciones, páginas web y servicios.
